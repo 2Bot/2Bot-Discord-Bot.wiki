@@ -24,7 +24,7 @@ Example: !owo help image</td>
         <td>!owo bigMoji</td>
         <td></td>
         <td>[emoji]</td>
-        <td>Sends a large version of the emoji as an image. 'bigMoji' can also be excluded as shorthand<br>Example: !owo bigMoji :pepe:</td>
+        <td>Sends a large version of the emoji as an image. 'bigMoji' can also be excluded as shorthand<br>Example: !owo bigMoji :pepe:<br>!owo :pepe:</td>
     </tr>
     <tr>
         <td>!owo whois</td>
@@ -32,7 +32,7 @@ Example: !owo help image</td>
         <td>[@user]</td>
         <td>Sends some basic details of the given user.
             If no [user] is supplied, the command callers details are shown instead<br>
-            Example: !owo whois @Strum355#1180</td>
+            Example: !owo whois @Strum355#0554</td>
     </tr>
     <tr>
         <td>!owo encode</td>
@@ -46,7 +46,7 @@ Example: !owo encode sha256 some text</td>
         <td></td>
         <td>[@user]</td>
         <td>Returns the given users avatar. If no user is specified, your own avatar is returned<br>
-            Example: !owo avatar @Strum355#1180</td>
+            Example: !owo avatar @Strum355#0554</td>
     </tr>
     <tr>
         <td>!owo invite</td>
@@ -61,10 +61,16 @@ Example: !owo encode sha256 some text</td>
         <td>Sends the link to 2Bots github repo!</td>
     </tr>
     <tr>
+        <td>!owo yt</td>
+        <td></td>
+        <td>[play/pause/unpause/skip]</td>
+        <td>Plays music from YouTube straight to a voice channel near you!</td>
+    </tr>
+    <tr>
         <td>!owo image</td>
         <td></td>
         <td>[save/recall/list/delete/status]</td>
-        <td>Save images and recall them at anytime! Everyone gets 8MB of image storage. Any name counts so long theres no / in it.Only you can 'recall' your saved images. There's a review process to make sure nothing illegal is being uploaded<br>
+        <td>Save images and recall them at anytime! Everyone gets 8MB of image storage. Only you can 'recall' your saved images. There's a review process to make sure nothing illegal is being uploaded<br>
 Example: !owo image save Happy 2B<br>
 >Image is sent off for reviewing. Confirmation of acceptance or rejection will follow<br>
 Example: !owo image recall Happy 2B<br>
@@ -87,28 +93,35 @@ Example: !owo image status<br>
 Example: !owo ibsearch lewds | format=gif | rating=e</td>
     </tr>
     <tr>
+        <td>!owo r34</td>
+        <td>NSFW</td>
+        <td>[term] [filter 1] [filter 2]</td>
+        <td>Searches and returns an image from rule34 for the given search term.<br>
+Example: !owo r34 lewds</td>
+    </tr>
+    <tr>
         <td>!owo setNSFW</td>
-        <td>ADMIN</td>
+        <td>PERMS</td>
         <td></td>
         <td>Enables or disables NSFW commands such as r34 and ibsearch. NSFW is always enabled in channels labeled as 'nsfw' and is disabled in all others by default</td>
     </tr>
     <tr>
         <td>!owo purge</td>
-        <td>ADMIN</td>
-        <td>[number]</td>
-        <td>Purges the n last messages in the channel, messages cannot be older than 14 days<br>
+        <td>PERMS</td>
+        <td>[number] [@user]</td>
+        <td>Purges the n last messages in the channel, messages cannot be older than 14 days. Specify a user to purge only their messages.<br>
 Example: !owo purge 20</td>
     </tr>
     <tr>
         <td>!owo logChannel</td>
-        <td>ADMIN</td>
-        <td>[channel ID]</td>
+        <td>PERMS</td>
+        <td>[channel]</td>
         <td>Changes the log channel to the channel with the given ID. Default is main channel<br>
-Example: !owo logChannel 284024358895091722</td>
+Example: !owo logChannel #logchan</td>
     </tr>
     <tr>
         <td>!owo setPrefix</td>
-        <td>ADMIN</td>
+        <td>PERMS</td>
         <td>[prefix] [trailing space?]</td>
         <td>Changes the prefix to [prefix] with optional trailing space<br>
 Example: !owo setPrefix ++ | true<br>
@@ -118,13 +131,13 @@ Result: `++help`</td>
     </tr>
     <tr>
         <td>!owo logging</td>
-        <td>ADMIN</td>
+        <td>PERMS</td>
         <td></td>
         <td>Toggles the very basic logging system 2Bot currently has. Logs will go in channel specified by !owo logChannel. Default: disabled</td>
     </tr>
     <tr>
         <td>!owo joinMessage</td>
-        <td>ADMIN</td>
+        <td>PERMS</td>
         <td>[enable?] [message] [channel ID]</td>
         <td>Enables or disables a welcome message that occurs whenever someone joins the server. %s in the message will tag the user.<br>
 Example (enable): !owo joinMessage true | Hey there %s! | 312294858582654978<br>
