@@ -1,0 +1,2 @@
+image::https://cdn.discordapp.com/avatars/301819949683572738/9dbf59e95edd3c65e629d1f02bcf306a.png?size=512[New 2Bot,300,300]
+image::https://noahsc.xyz/images/2bot.png[Old 2Bot,300,300]
