@@ -1,1 +1,4 @@
-[Strum355](https://github.com/Strum355)
+- [Strum355](https://github.com/Strum355)
+- [crnbrdrck](https://github.com/crnbrdrck)
+- [Necroforger](https://github.com/Necroforger)
+- [silvia-odwyer](https://github.com/silvia-odwyer)
