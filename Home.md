@@ -1,4 +1,4 @@
-Welcome to the 2Bot wiki!
+## Welcome to the 2Bot wiki!
 
 Read the details of commands [here!](https://github.com/Strum355/2Bot-Discord-Bot/wiki/Commands)  
 
